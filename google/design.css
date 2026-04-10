@@ -1,0 +1,57 @@
+#login { width:600px; margin:0 auto;}
+#login h1, #login h2  {text-align: center;}
+#login h1 {margin-top: 50px;}
+#login h1:nth-child(2) {margin-top: 20px; font-size: 1.2rem; font-weight: 700 ;}
+#login h1 img {width: 100px;}
+#login h2 {margin: 20px 0;}
+#login #login_frm {}
+#login #login_frm fieldset {}
+#login #login_frm fieldset ul {margin-bottom: 30px;}
+#login #login_frm fieldset ul li {}
+#login #login_frm fieldset ul li input[name=user_id] {
+    border: 1px solid #aaa; width: 100%;
+    padding:15px 10px;
+    border-radius: 5px; /* 수정 */
+    margin-bottom: 10px;
+}
+#login #login_frm fieldset ul li:nth-child(2) {margin-bottom:50px;}
+#login #login_frm fieldset ul li {line-height:1.5;}
+#login #login_frm fieldset ul li a {
+    color: #1a73e8;
+}
+#login #login_frm fieldset .bottom {
+    display: flex; flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+#login #login_frm fieldset .bottom .join {
+    color: #1a73e8;
+}
+#login #login_frm fieldset .bottom #next_btn {
+    background: #1a73e8; color: #fff;
+    padding: 10px 20px; border-radius: 5px;
+}
+/* design.css 수정 */
+#login footer {
+    margin-top: 50px;
+    display: flex;             /* 가로로 나란히 배치 */
+    justify-content: space-between; /* 양 끝으로 쫙 밀기 */
+    align-items: center;       /* 높이 중앙 맞춤 */
+}
+
+#login footer .right {
+    display: flex;             /* 도움말, 약관들도 가로로 배치 */
+    gap: 20px;                 /* 글자들 사이 간격 벌리기 */
+}
+
+#login footer .right a {
+    color: #70757a;            /* 구글 푸터 회색 */
+    font-size: 0.8rem;
+    margin-left: 0;            /* 기존 margin-left 대신 gap 사용 추천 */
+}
+
+#login footer #lang_select {}
+#login footer #lang_select option {}
+#login footer .right a:first-child { /* 수정 */
+    margin-left: 0;
+}
